@@ -1,4 +1,4 @@
-Here’s a **ready-to-use README.md** tailored for your Talrn assessment project with your name/email and Gmail OTP integration instructions:
+Here’s a **ready-to-use README.md** tailored for my Talrn assessment project with my name/email and Gmail OTP integration instructions:
 
 ```markdown
 # Talrn Assessment - React Project
